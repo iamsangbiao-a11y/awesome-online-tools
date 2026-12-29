@@ -6512,5 +6512,13 @@
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
+  },
+  {
+    "name": "FlipMarginCalc",
+    "url": "https://flipmargincalc.com/",
+    "description": "Compare marketplace seller fees, net profit, and reverse pricing across eBay, Etsy, Amazon, PayPal, Stripe, Depop, Mercari, and Poshmark in your browser.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
